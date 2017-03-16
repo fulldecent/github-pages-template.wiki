@@ -1,4 +1,4 @@
-In cPanel.
+## In cPanel
 
 1. First make sure you are using version 38 or higher.
 2. Enable the Let's Encrypt extension.
